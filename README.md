@@ -42,6 +42,7 @@
 |---|---|
 | 저자 | 이민수 (Minsoo Lee) · [LinkedIn](https://www.linkedin.com/in/min-soo-lee-a2632367/) · 조지희 (Jihee Jo) |
 | 검수 | 조지희 (Jihee Jo) |
+| 번역 (영어·일본어·중국어판) | 조지희 (Jihee Jo) |
 | 출판 | 부크크(BOOKK) · 종이책(흑백) · PDF 전자책 / 유페이퍼 · EPUB 전자책(2026-09-05 판매 개시) |
 | ISBN | 979-11-12-21479-9 (종이책) |
 | 출간일 | 2026-06-11 |
