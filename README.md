@@ -2,6 +2,8 @@
 
 > 지어낸 숫자는 한 개도 없다
 
+🧰 책에서 만드는 메모리·훅·회고 구조를 바로 따라 해 보려면 → [harness-starter-kit](https://github.com/eremes81/harness-starter-kit)
+
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://github.com/eremes81/game-design-ai-practice/blob/main/LICENSE)
 [![ISBN](https://img.shields.io/badge/ISBN-979--11--12--21479--9-blue.svg)](https://bookk.co.kr/bookStore/6a298be0ff49b1a6034c7703)
 [![부크크에서 구매](https://img.shields.io/badge/BOOKK-%EC%A2%85%EC%9D%B4%EC%B1%85%20%EA%B5%AC%EB%A7%A4-orange.svg)](https://bookk.co.kr/bookStore/6a298be0ff49b1a6034c7703)
